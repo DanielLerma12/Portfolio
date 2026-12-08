@@ -5,7 +5,7 @@
       <stop offset="0.55" stop-color="#c4c1b9"/>
       <stop offset="1" stop-color="#8a8882"/>
     </linearGradient>
-    <linearGradient id="d" gradientUnits="userSpaceOnUse" x1="70" y1="120" x2="215" y2="40"><stop offset="0.000" stop-color="#f8a854"/><stop offset="0.122" stop-color="#f8a854"/><stop offset="0.212" stop-color="#fa7861"/><stop offset="0.288" stop-color="#fa7861"/><stop offset="0.378" stop-color="#e283c5"/><stop offset="0.455" stop-color="#e283c5"/><stop offset="0.545" stop-color="#c79cfc"/><stop offset="0.622" stop-color="#c79cfc"/><stop offset="0.712" stop-color="#47b3ff"/><stop offset="0.788" stop-color="#47b3ff"/><stop offset="0.878" stop-color="#67d0a4"/><stop offset="1.000" stop-color="#67d0a4"/></linearGradient>
+    <linearGradient id="d" gradientUnits="userSpaceOnUse" x1="70" y1="120" x2="215" y2="40"><stop offset="0.000" stop-color="#fac761"/><stop offset="0.122" stop-color="#fac761"/><stop offset="0.212" stop-color="#fa8f61"/><stop offset="0.288" stop-color="#fa8f61"/><stop offset="0.378" stop-color="#fa61cc"/><stop offset="0.455" stop-color="#fa61cc"/><stop offset="0.545" stop-color="#8761fa"/><stop offset="0.622" stop-color="#8761fa"/><stop offset="0.712" stop-color="#61bafa"/><stop offset="0.788" stop-color="#61bafa"/><stop offset="0.878" stop-color="#61faba"/><stop offset="1.000" stop-color="#61faba"/></linearGradient>
     <path id="h" d="M64 86L112 106L221 20L128 228Z"/>
     <clipPath id="top"><path d="M40 126L118 150L240 56L300 -40L-40 -40Z"/></clipPath>
     <clipPath id="bot"><path d="M40 126L118 150L240 56L300 300L-40 300Z"/></clipPath>
